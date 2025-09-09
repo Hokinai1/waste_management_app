@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "title": "Notion de déchet",
+    "content": "Un déchet est toute substance ou tout objet dont le détenteur se défait ou a l'intention ou l'obligation de se défaire. Les déchets peuvent être classés en plusieurs catégories selon leur nature, leur composition et leur impact sur l'environnement.\n\nIl existe deux grandes familles de déchets :\n- Les déchets ménagers : produits par les foyers\n- Les déchets industriels : produits par les entreprises et industries\n\nLa gestion des déchets est l'ensemble des activités qui permettent de traiter les déchets depuis leur production jusqu'à leur élimination ou valorisation finale.",
+    "category": "concepts"
+  },
+  {
+    "id": 2,
+    "title": "Types de déchets",
+    "content": "Les déchets peuvent être classés en plusieurs types selon leur nature :\n\n1. DÉCHETS ORGANIQUES :\n   - Restes alimentaires\n   - Déchets verts (végétaux)\n   - Compostables\n\n2. DÉCHETS RECYCLABLES :\n   - Plastique (bouteilles, emballages)\n   - Verre (bouteilles, pots)\n   - Métal (canettes, conserves)\n   - Papier et carton\n\n3. DÉCHETS NON RECYCLABLES :\n   - Certains plastiques complexes\n   - Couches jetables\n   - Produits hygiéniques\n   - Déchets souillés\n\n4. DÉCHETS SPÉCIAUX :\n   - Piles et batteries\n   - Produits électroniques\n   - Médicaments\n   - Produits chimiques",
+    "category": "classification"
+  },
+  {
+    "id": 3,
+    "title": "Catégories de déchets",
+    "content": "CATÉGORIES PRINCIPALES DE DÉCHETS :\n\n🔵 DÉCHETS MENAGERS :\n- Ordures ménagères résiduelles\n- Emballages recyclables\n- Verre\n- Déchets verts\n- Encombrants\n\n🟢 DÉCHETS INDUSTRIELS :\n- Déchets industriels banals (DIB)\n- Déchets industriels spéciaux (DIS)\n- Déchets d'activités de soins\n\n🟠 DÉCHETS DANGEREUX :\n- Piles et accumulateurs\n- Produits chimiques\n- Huiles usagées\n- Amiante\n- Solvants\n\n🟣 DÉCHETS DE CONSTRUCTION :\n- Gravats\n- Béton\n- Bois\n- Métaux\n- Plastiques",
+    "category": "classification"
+  },
+  {
+    "id": 4,
+    "title": "Statistiques de déchets au Togo",
+    "content": "SITUATION DES DÉCHETS AU TOGO :\n\n📊 CHIFFRES CLÉS :\n- Production annuelle : environ 1,2 million de tonnes\n- Production par habitant : 0,6 kg/jour en milieu urbain\n- Taux de collecte : 40% en moyenne nationale\n- Taux de recyclage : moins de 5%\n\n🏙️ RÉPARTITION GÉOGRAPHIQUE :\n- Lomé : 750 000 tonnes/an\n- Kara : 150 000 tonnes/an\n- Sokodé : 100 000 tonnes/an\n- Autres villes : 200 000 tonnes/an\n\n🔄 COMPOSITION DES DÉCHETS :\n- Matières organiques : 55%\n- Plastiques : 15%\n- Papiers/cartons : 8%\n- Verre : 5%\n- Métaux : 3%\n- Autres : 14%\n\n🎯 DÉFIS PRINCIPAUX :\n- Faible taux de collecte en milieu rural\n- Insuffisance d'infrastructures de traitement\n- Manque de centres de tri modernes\n- Faible sensibilisation au tri sélectif",
+    "category": "statistics"
+  },
+  {
+    "id": 5,
+    "title": "Comment bien trier ses déchets",
+    "content": "GUIDE PRATIQUE DU TRI SÉLECTIF :\n\n🗑️ POUR LES EMBALLAGES RECYCLABLES :\n- Bien vider et nettoyer les contenants\n- Aplatir les cartons et bouteilles plastiques\n- Ne pas emballer les déchets recyclables dans des sacs plastiques\n\n♻️ CE QUI SE RECYCLE :\n- Bouteilles et flacons plastiques\n- Boîtes de conserve, canettes, aérosols\n- Cartons, journaux, magazines\n- Bouteilles, pots et bocaux en verre\n\n❌ CE QUI NE SE RECYCLE PAS :\n- Plastiques souples (sacs, films)\n- Vaisselle en verre ou porcelaine\n- Couches, serviettes hygiéniques\n- Déchets alimentaires\n- Produits chimiques\n\n📋 CONSEILS PRATIQUES :\n- Utiliser des poubelles séparées\n- Éduquer tous les membres de la famille\n- Consulter les consignes locales de tri\n- Participer aux programmes de collecte sélective",
+    "category": "practical"
+  },
+  {
+    "id": 6,
+    "title": "Compostage des déchets organiques",
+    "content": "LE COMPOSTAGE : SOLUTION NATURELLE POUR LES DÉCHETS ORGANIQUES\n\n🌱 POURQUOI COMPOSTER ?\n- Réduit de 30% le volume des ordures ménagères\n- Produit un engrais naturel de qualité\n- Évite la production de méthane dans les décharges\n- Améliore la qualité des sols\n\n🍃 CE QU'ON PEUT COMPOSTER :\n- Épluchures de fruits et légumes\n- Marc de café avec filtre\n- Sachets de thé\n- Fleurs fanées\n- Coquilles d'œufs broyées\n- Papier non glacé\n\n🚫 CE QU'ON NE PEUT PAS COMPOSTER :\n- Viande, poisson, produits laitiers\n- Matières grasses\n- Plastiques, verre, métaux\n- Litières d'animaux\n- Plantes malades\n\n🔧 MÉTHODES DE COMPOSTAGE :\n- Compostage en tas (jardin)\n- Composteur domestique (balcon)\n- Lombricompostage (intérieur)\n- Compostage collectif (quartier)",
+    "category": "practical"
+  },
+  {
+    "id": 7,
+    "title": "Réduction des déchets à la source",
+    "content": "LA PRÉVENTION : MEILLEURE SOLUTION POUR LES DÉCHETS\n\n🎯 STRATÉGIES DE RÉDUCTION :\n\n🛍️ ACHATS RESPONSABLES :\n- Préférer les produits sans emballage\n- Choisir des produits durables et réparables\n- Utiliser des sacs réutilisables\n- Acheter en vrac quand c'est possible\n\n🏠 AU QUOTIDIEN :\n- Éviter les produits jetables\n- Réparer au lieu de jeter\n- Donner ou vendre ce qui peut servir\n- Imprimer seulement si nécessaire\n\n🍽️ ALIMENTATION :\n- Acheter les quantités nécessaires\n- Bien conserver les aliments\n- Cuisiner les restes\n- Composter les déchets organiques\n\n📊 IMPACT :\n- Jusqu'à 100 kg de déchets évités par personne/an\n- Économies financières importantes\n- Réduction de l'impact environnemental\n- Préservation des ressources naturelles",
+    "category": "prevention"
+  },
+  {
+    "id": 8,
+    "title": "Recyclage des déchets électroniques",
+    "content": "DÉCHETS D'EQUIPEMENTS ÉLECTRIQUES ET ÉLECTRONIQUES (D3E)\n\n📱 POURQUOI RECYCLER ?\n- Contiennent des métaux précieux (or, argent, cuivre)\n- Peuvent contenir des substances dangereuses (plomb, mercure)\n- Taux de recyclage très faible au Togo (<2%)\n\n💻 ÉQUIPEMENTS CONCERNÉS :\n- Téléphones portables et smartphones\n- Ordinateurs et périphériques\n- Téléviseurs et écrans\n- Appareils électroménagers\n- Piles et batteries\n\n♻️ PROCÉDURE DE RECYCLAGE :\n1. Ne pas jeter avec les ordures ménagères\n2. Apporter dans les points de collecte spécialisés\n3. Les centres de tri séparent les composants\n4. Les matériaux sont valorisés ou traités\n\n📍 POINTS DE COLLECTE AU TOGO :\n- Centres de collecte agréés dans les grandes villes\n- Magasins d'électronique partenaires\n- Campagnes de collecte ponctuelles\n- Centres de traitement spécialisés",
+    "category": "recycling"
+  }
+]

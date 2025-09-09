@@ -1,0 +1,14 @@
+[
+  {
+    "id": 1,
+    "name": "Plastique",
+    "icon": "plastic",
+    "description": "Les déchets plastiques mettent entre 100 et 1000 ans à se décomposer. Il est important de les trier correctement pour favoriser leur recyclage."
+  },
+  {
+    "id": 2,
+    "name": "Verre",
+    "icon": "glass",
+    "description": "Le verre est 100% recyclable à l'infini. Pensez à bien le laver avant de le jeter dans les conteneurs appropriés."
+  }
+]
